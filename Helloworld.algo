@@ -10,7 +10,7 @@ Algo HelloWorld {
     Créer la couleur bleue
     Mettre la couleur bleue sur le label
     // Fond
-    Mettre la couleur de fond en vert
+    Mettre la couleur de fond en cyan
     // Finalisation
     Ajouter le label sur la fenetre
     Afficher la fenêtre
