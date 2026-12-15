@@ -10,7 +10,7 @@ Algo HelloWorld {
     Créer la couleur jaune
     Mettre la couleur jaune sur le label
     // Fond
-    Mettre la couleur de fond en jaune
+    Mettre la couleur de fond en vert
     // Finalisation
     Ajouter le label sur la fenetre
     Afficher la fenêtre
