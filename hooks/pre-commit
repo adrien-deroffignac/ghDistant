@@ -1,0 +1,19 @@
+#!/bin/bash
+# Hook pre-commit : ajoute suivi/commitInfo.txt au commit si on répond 'y'
+# A placer dans .git/hooks/ sous le nom 'pre-commit'
+
+SUIVIPATH=suivi
+
+read -p "Ajouter le fichier de suivi à ce commit (y/[n]) ?" yn < /dev/tty
+yn=${yn:-n}
+
+case $yn in
+  [Yy]* )
+    mkdir -p $SUIVIPATH
+    echo "commit vérifié le $(date '+%d/%m/%Y %H:%M:%S')" > $SUIVIPATH/commitInfo.txt
+    echo "-> $SUIVIPATH/commitInfo.txt ajouté au commit"
+    git add $SUIVIPATH/commitInfo.txt
+    exit 0;;
+  * )
+    exit 0;;
+esac
