@@ -9,6 +9,8 @@ Algo HelloWorld {
     Créer un label avec du texte centré et contenant le texte HELLO_WORLD
     Créer la couleur bleue
     Mettre la couleur bleue sur le label
+    // Fond
+    Mettre la couleur de fond en vert
     // Finalisation
     Ajouter le label sur la fenetre
     Afficher la fenêtre
